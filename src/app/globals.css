@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta de marca — docs/nutriologa_landing_v2/04-identidad-visual.md
+     Verde y café tomados directamente del SVG del logo (no había hex en los docs). */
+  --color-coral: #f05256;
+  --color-coral-dark: #d43d41;
+  --color-verde: #8fc245;
+  --color-cafe: #663114;
+
+  --color-cream: #fdf9f3;
+  --color-ink: #201c1a;
+  --color-ink-soft: #55504c;
+
+  --background: #ffffff;
+  --foreground: var(--color-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-coral: var(--color-coral);
+  --color-coral-dark: var(--color-coral-dark);
+  --color-verde: var(--color-verde);
+  --color-cafe: var(--color-cafe);
+  --color-cream: var(--color-cream);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+
+  --font-sans: var(--font-univers);
+  --font-display: var(--font-univers-condensed);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,618 @@
+Nueva propuesta de landing
+Flujo general
+LANDING
+   │
+   ├── Conocer a la nutrióloga
+   │
+   ├── Identificar necesidad
+   │
+   ├── Conocer servicios
+   │
+   ├── Ver formación y experiencia
+   │
+   ├── Generar confianza
+   │
+   ▼
+AGENDAR CITA
+   │
+   ▼
+CALENDARIO
+   │
+   ├── Seleccionar fecha
+   ├── Seleccionar horario
+   └── Confirmar datos
+   │
+   ▼
+WHATSAPP
+   │
+   ▼
+"Hola, quiero confirmar mi cita..."
+
+Esto me gusta mucho más que simplemente tener un botón de WhatsApp.
+
+1. Navbar
+
+El navbar debe tener un CTA permanentemente visible.
+
+┌─────────────────────────────────────────────────────┐
+│ 🍎 NUTRIÓLOGA      Inicio  Sobre mí  Servicios      │
+│                              Formación   [AGENDAR]  │
+└─────────────────────────────────────────────────────┘
+Navegación
+Inicio
+Sobre mí
+Servicios
+Formación
+Educación continua
+
+Y a la derecha:
+
+🟠 AGENDAR CITA
+
+Este botón debe destacar visualmente.
+
+En mobile:
+
+┌────────────────────────────┐
+│ LOGO                  ☰    │
+└────────────────────────────┘
+
+Y podríamos considerar un botón flotante de "Agendar cita" en mobile.
+
+2. Hero
+
+Aquí cambiaría bastante respecto a la propuesta anterior.
+
+No empezaría hablando de la formación.
+
+Primero queremos que la persona piense:
+
+"Esta profesional puede ayudarme."
+
+Propuesta
+Tu alimentación también forma parte de tu bienestar.
+
+Encuentra una forma de alimentarte que se adapte a ti, tus objetivos y tu estilo de vida.
+
+CTA principal
+
+AGENDAR CITA
+
+CTA secundario
+
+Conoce mi enfoque
+
+A la derecha:
+
+Fotografía profesional de la nutrióloga.
+
+Importante
+
+El botón AGENDAR CITA debe aparecer aquí.
+
+No:
+
+Más información
+
+No:
+
+Contáctame
+
+Sino:
+
+Agendar cita
+
+Porque ya sabemos cuál es el objetivo del sitio.
+
+3. Identificación
+
+Después del Hero quiero que el visitante pueda identificarse.
+
+¿Qué te gustaría mejorar?
+
+Podríamos mostrar cuatro opciones:
+
+┌─────────────────┐
+│       ⚖️        │
+│                 │
+│ Control de peso │
+└─────────────────┘
+
+
+┌─────────────────┐
+│       🥗        │
+│                 │
+│ Mejorar hábitos │
+└─────────────────┘
+
+
+┌─────────────────┐
+│       ❤️        │
+│                 │
+│ Cuidar mi salud │
+└─────────────────┘
+
+
+┌─────────────────┐
+│       🏃        │
+│                 │
+│ Rendimiento     │
+└─────────────────┘
+
+Esto no tiene que ser funcional.
+
+Es principalmente una herramienta de identificación visual.
+
+Y debajo:
+
+¿Quieres comenzar a trabajar en tus objetivos?
+
+[ AGENDAR CITA ]
+4. ¿Qué puedes esperar de tu consulta?
+
+Aquí venderíamos el servicio.
+
+Una consulta pensada para ti
+01 — Evaluación
+
+Conocer tus hábitos, necesidades, objetivos y contexto.
+
+02 — Plan personalizado
+
+Diseñar una estrategia adaptada a tu estilo de vida.
+
+03 — Educación nutricional
+
+Comprender tus decisiones alimentarias y desarrollar herramientas.
+
+04 — Seguimiento
+
+Acompañamiento y ajustes durante el proceso.
+
+Y nuevamente:
+
+[ AGENDAR CITA ]
+5. Sobre mí
+
+Ahora sí presentamos a la persona.
+
+Hola, soy [Nombre]
+
+Foto + texto.
+
+Soy Licenciada en Nutrición y mi objetivo es acompañarte en la construcción de hábitos que puedan formar parte de tu vida cotidiana.
+
+Y aquí pondría un pequeño bloque:
+
+Licenciada en Nutrición
+Cédula profesional XXXXX
+
+
++ X cursos y actualizaciones
++ X años de formación
+
+No inventamos los números, obviamente.
+
+CTA
+
+Conoce mi formación →
+
+Este botón lleva a la siguiente sección.
+
+6. Formación académica
+
+Aquí es donde la página se empieza a diferenciar.
+
+Formación que respalda mi práctica
+
+Mi preparación profesional es parte fundamental de la atención que ofrezco.
+
+Y una timeline:
+
+             FORMACIÓN
+
+
+2020
+  ●
+  │  Licenciatura en Nutrición
+  │  Universidad XXXXX
+  │
+2022
+  ●
+  │  Diplomado en XXXXX
+  │  Institución XXXXX
+  │
+2024
+  ●
+  │  Especialidad / Certificación
+  │  Institución XXXXX
+  │
+2025
+  ●
+     Programa especializado
+     Institución XXXXX
+
+Visualmente puede ser una de las secciones más bonitas de la página.
+
+7. Educación continua
+
+Aquí hacemos la diferencia entre:
+
+"Estudió nutrición"
+
+y
+
+"Continúa preparándose."
+
+La nutrición está en constante evolución
+
+Por eso continúo actualizando mis conocimientos mediante cursos, talleres y programas especializados.
+
+Cards:
+
+┌─────────────────────────┐
+│ 2025                    │
+│                         │
+│ Nutrición clínica       │
+│ avanzada                │
+│                         │
+│ Institución XXXXX       │
+└─────────────────────────┘
+
+
+┌─────────────────────────┐
+│ 2024                    │
+│                         │
+│ Curso de XXXXX          │
+│                         │
+│ Institución XXXXX       │
+└─────────────────────────┘
+
+
+┌─────────────────────────┐
+│ 2024                    │
+│                         │
+│ Certificación XXXXX     │
+│                         │
+│ Institución XXXXX       │
+└─────────────────────────┘
+
+No mostraría absolutamente todos los cursos.
+
+Seleccionaría los más relevantes.
+
+8. Servicios
+
+Ahora que ya conocemos a la profesional y sabemos que está preparada:
+
+¿Cómo puedo ayudarte?
+
+Máximo 4 servicios.
+
+Por ejemplo:
+
+Consulta nutricional
+
+Evaluación y acompañamiento personalizado.
+
+Control de peso
+
+Estrategias orientadas a objetivos sostenibles.
+
+Nutrición clínica
+
+Atención adaptada a necesidades específicas.
+
+Educación nutricional
+
+Herramientas para mejorar la relación con la alimentación.
+
+Cada servicio podría tener un pequeño:
+
+Conocer más →
+
+Pero el CTA general sigue siendo:
+
+AGENDAR CITA
+9. ¿Por qué elegir este acompañamiento?
+
+Esta sección me parece importante para convertir.
+
+No hablaría nuevamente de estudios.
+
+Hablaría de beneficios.
+
+Una atención centrada en ti
+
+Personalizada
+
+No todos tenemos las mismas necesidades.
+
+Realista
+
+Estrategias que puedan adaptarse a tu vida cotidiana.
+
+Profesional
+
+Con una preparación respaldada por formación académica y actualización continua.
+
+Cercana
+
+Un acompañamiento donde puedas sentirte escuchado.
+
+10. Testimonios
+
+Si existen testimonios reales:
+
+Historias que inspiran
+"................."
+
+
+— Paciente
+
+Dos o tres máximo.
+
+Y debajo:
+
+¿Quieres comenzar tu propio proceso?
+
+[ AGENDAR CITA ]
+
+11. CTA final
+
+Aquí haría una sección bastante grande.
+
+Con el coral del logo.
+
+Tu bienestar puede comenzar con una decisión.
+
+Agenda una consulta y comienza a trabajar en tus objetivos nutricionales.
+
+🟠 AGENDAR CITA
+
+Esta sería probablemente la sección visualmente más fuerte después del Hero.
+
+12. Footer
+🍎 LOGO
+
+
+[Nombre]
+Lic. en Nutrición
+
+
+Cédula profesional: XXXXX
+
+
+WhatsApp
+Instagram
+Facebook
+
+
+© 2026
+Aviso de privacidad
+Y ahora viene lo interesante: el flujo de agendamiento
+
+Aquí es donde sí cambiaría la arquitectura del proyecto.
+
+Ya no estamos hablando solamente de una landing.
+
+Tendríamos:
+
+Landing
+   │
+   │ AGENDAR CITA
+   ▼
+/agendar
+   │
+   ├── Seleccionar servicio
+   │
+   ├── Seleccionar fecha
+   │
+   ├── Seleccionar horario
+   │
+   └── Datos del paciente
+          │
+          ▼
+     Confirmar cita
+          │
+          ▼
+       WhatsApp
+Vista /agendar
+
+Yo no haría que el calendario aparezca como un modal pequeño.
+
+Crearía una vista dedicada.
+
+Por ejemplo:
+
+┌─────────────────────────────────────────────────────────┐
+│ LOGO                                      ← Volver       │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│                  Agenda tu consulta                    │
+│                                                         │
+│        Selecciona el servicio que deseas               │
+│                                                         │
+│       ┌─────────────────────────────────────┐           │
+│       │ Consulta nutricional                │           │
+│       │ Duración: 60 min                    │           │
+│       └─────────────────────────────────────┘           │
+│                                                         │
+│                  Selecciona una fecha                   │
+│                                                         │
+│       ┌─────────────────────────────────────┐           │
+│       │       < Agosto 2026 >               │           │
+│       │                                     │           │
+│       │ L  M  M  J  V  S  D                │           │
+│       │             1  2  3                 │           │
+│       │  4  5  6  7  8  9 10                │           │
+│       │ 11 12 13 14 15 16 17                │           │
+│       │ 18 19 20 21 22 23 24                │           │
+│       └─────────────────────────────────────┘           │
+│                                                         │
+│                  Horarios disponibles                   │
+│                                                         │
+│       [ 09:00 ] [ 10:00 ] [ 11:00 ]                    │
+│       [ 12:00 ] [ 16:00 ] [ 17:00 ]                    │
+│                                                         │
+│                    [ CONTINUAR ]                        │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+Después: datos del paciente
+
+Una segunda etapa:
+
+┌──────────────────────────────────────────┐
+│             Tus datos                    │
+│                                          │
+│ Nombre                                   │
+│ [________________________]               │
+│                                          │
+│ Teléfono                                 │
+│ [________________________]               │
+│                                          │
+│ Correo                                   │
+│ [________________________]               │
+│                                          │
+│ Fecha: 20 Agosto                         │
+│ Hora: 10:00                              │
+│ Servicio: Consulta nutricional           │
+│                                          │
+│       [ CONFIRMAR CITA ]                 │
+└──────────────────────────────────────────┘
+Y finalmente WhatsApp
+
+Después de confirmar:
+
+              ✓
+
+
+        ¡Casi está lista!
+
+
+Tu solicitud de cita ha sido preparada.
+
+
+Fecha:
+20 de agosto de 2026
+
+
+Hora:
+10:00 AM
+
+
+Servicio:
+Consulta nutricional
+
+
+
+
+[ CONFIRMAR POR WHATSAPP ]
+
+Al pulsarlo, se abre WhatsApp con un mensaje preconstruido.
+
+Por ejemplo:
+
+Hola, soy Alberto. Me gustaría confirmar una cita de consulta nutricional para el 20 de agosto a las 10:00 AM.
+
+La nutrióloga recibe el mensaje y puede confirmar manualmente.
+
+Una consideración importante
+
+Hay dos niveles de complejidad que podemos implementar.
+
+🟢 MVP
+
+El calendario funciona del lado del frontend.
+
+Calendario
+     ↓
+Horario
+     ↓
+Datos
+     ↓
+WhatsApp
+
+La disponibilidad podría estar definida inicialmente en configuración.
+
+Es relativamente sencillo.
+
+🔵 Versión completa
+
+Posteriormente:
+
+              Backend
+                 │
+        ┌────────┴────────┐
+        │                 │
+     Agenda            Pacientes
+        │                 │
+        └────────┬────────┘
+                 │
+             Calendario
+
+Y la nutrióloga podría tener un panel para:
+
+Bloquear horarios.
+Ver citas.
+Cancelar.
+Reprogramar.
+Cambiar horarios.
+Ver disponibilidad.
+
+Yo empezaría con el MVP.
+
+No necesitamos construir todo eso para validar la idea.
+
+La arquitectura final que recomiendo
+                    LANDING
+                       │
+        ┌──────────────┴──────────────┐
+        │                             │
+   INFORMACIÓN                    CONVERSIÓN
+        │                             │
+        ├─ Sobre mí                   │
+        ├─ Servicios                  │
+        ├─ Formación                  │
+        ├─ Cursos                     │
+        ├─ Enfoque                    │
+        └─ Testimonios                │
+                                      │
+                              ┌───────▼───────┐
+                              │ AGENDAR CITA  │
+                              └───────┬───────┘
+                                      │
+                              ┌───────▼───────┐
+                              │   CALENDARIO  │
+                              └───────┬───────┘
+                                      │
+                              ┌───────▼───────┐
+                              │    HORARIO    │
+                              └───────┬───────┘
+                                      │
+                              ┌───────▼───────┐
+                              │ DATOS PACIENTE │
+                              └───────┬───────┘
+                                      │
+                              ┌───────▼───────┐
+                              │   WHATSAPP    │
+                              └───────────────┘
+Y algo que considero clave
+
+No pondría "Agendar cita" solamente al final.
+
+Lo pondría estratégicamente en:
+
+Navbar
+Hero
+Después de "¿Qué incluye tu consulta?"
+Después de servicios
+CTA final
+
+Pero sin que se sienta repetitivo. El mismo CTA aparece en diferentes momentos porque el visitante puede estar listo para agendar en cualquiera de ellos.
+
+Con este enfoque, la página ya tiene una narrativa mucho más clara:
+
+Me identifico → conozco a la profesional → veo que está preparada → entiendo qué recibiré → confío → agendo.
+
+Y eso, en mi opinión, es una mejor base para el proyecto que la landing puramente informativa que planteamos inicialmente.
